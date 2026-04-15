@@ -1,0 +1,52 @@
+{
+  "heading": "G7AU_Changes in States of Matter",
+  "topics": [
+    {
+      "heading": "Changes in States of Matter",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "How is temperature related to kinetic energy? (2 marks)",
+          "text_area": "",
+          "answer": ["Temperature is a measure of the average kinetic energy of the particles in a substance. It tells us how fast the particles are moving. When the temperature increases, the particles gain kinetic energy and move faster. When the temperature decreases, the particles lose kinetic energy and move more slowly. Thus, higher temperature means higher average kinetic energy of particles."]
+        },
+        {
+          "questionNo": 2,
+          "type": "long",
+          "question": "How does temperature affect the state of matter? (5 marks)",
+          "text_area": "",
+          "answer": ["The state of matter depends on how its particles are arranged and the energy they have.<br><br>When a substance is heated, its particles gain extra kinetic energy and start moving faster.<br>As their energy increases, they are able to overcome the forces of attraction holding them together. Because of this, the distance between particles starts increasing. At first, this increases the size of the substance, and if enough energy is supplied, it leads to a change of state.<br><br>On the other hand, when a substance is cooled, its particles lose kinetic energy and start moving more slowly.<br>As their energy decreases, the forces of attraction become stronger, and the movement of particles becomes more restricted. Eventually, they come closer and settle into fixed positions, resulting in a change of state."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Two samples, A and B, contain particles of the same mass. The particles in sample B have a higher average speed than those in sample A. Which sample has the higher average kinetic energy? Justify your answer.<br><img width='40%' src='./assests/1.png'><br>(3 marks)",
+          "text_area": "",
+          "answer": ["Sample B has the higher average kinetic energy. Since both samples have particles of the same mass, the particles in sample B are moving faster. Faster-moving particles have more kinetic energy, so sample B has the greater average kinetic energy."]
+        },
+        {
+          "questionNo": 4,
+          "type": "short",
+          "question": "Two samples, A and B, are given. Each particle in sample A has less mass than each particle in sample B. All particles in both samples are moving at the same average speed. Which sample has the higher temperature? Justify your answer.<br><img width='40%' src='./assests/2.png'><br>(3 marks)",
+          "text_area": "",
+          "answer": ["Temperature depends on the average kinetic energy of the particles. Since the particles in both samples have the same average speed, the sample with the greater particle mass will have more kinetic energy. Therefore, sample B has the higher temperature because its particles are heavier."]
+        },
+        {
+          "questionNo": 5,
+          "type": "short",
+          "question": "Why does pressure have very little effect on solids and liquids? (2 marks)",
+          "text_area": "",
+          "answer": ["Pressure has very little effect on solids and liquids because their particles are already packed very closely together with very little empty space between them. Since the particles cannot be brought much closer, applying pressure does not easily change their arrangement or state. Therefore, solids and liquids usually do not change their state under normal pressure."]
+        },
+        {
+          "questionNo": 6,
+          "type": "short",
+          "question": "How does pressure affect gases? (3 marks)",
+          "text_area": "",
+          "answer": ["Pressure affects gases greatly during a change of state because gas particles are far apart and can be pushed closer together easily. When pressure is increased, the particles come closer, which helps the gas change into a liquid. <br>On the other hand, when pressure is decreased, the particles get more space to move apart. In gases, this causes them to spread out more. In some cases, it can even help a liquid change into gas at a lower temperature."]
+        }
+      ]
+    }
+  ]
+}
